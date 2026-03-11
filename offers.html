@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>العروض - Dog comfort hotel</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Dog comfort hotel</h1>
+  <p>فندق متخصص في رعاية الكلاب والحيوانات الأليفة</p>
+  <div class="header-buttons">
+    <button id="darkBtn" onclick="darkMode()">الوضع الليلي</button>
+    <button id="transBtn" onclick="translatePage()"> English</button>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html"   data-key="navHome">الرئيسية</a>
+  <a href="food.html"    data-key="navFood">الطعام</a>
+  <a href="health.html"  data-key="navHealth">الصحة والجمال</a>
+  <a href="cats.html"    data-key="navCats">رعاية القطط</a>
+  <a href="offers.html"  data-key="navOffers">العروض</a>
+  <a href="about.html"   data-key="navAbout">من نحن</a>
+  <a href="reviews.html" data-key="navReviews">التقييم</a>
+  <a href="booking.html" data-key="navBooking">احجز الآن</a>
+  <a href="cart.html"    data-key="navCart">🛒 السلة <span id="cartBadge" style="background:#fff;color:#ff7a00;border-radius:50%;padding:1px 6px;font-size:0.75rem;font-weight:700;display:none;margin-right:3px"></span></a>
+  <div class="search-wrapper">
+    <input id="search" placeholder="ابحث..." autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</nav>
+
+<section>
+  <h2>العروض</h2>
+  <p>استفد من عروضنا الحصرية لفترة محدودة!</p>
+
+  <div class="cards-container">
+    <div class="card">
+      <div style="overflow:hidden"><img src="https://media.istockphoto.com/id/1331089278/photo/cat-and-dog-wash-together.jpg?s=1024x1024&w=is&k=20&c=hB4r_QhUxO1NcQsneS6xJZvA7QWOFJGvbXXmexgpHIQ=" alt="عرض الاستحمام"></div>
+      <h3> خصم 20% على الاستحمام</h3>
+      <p>تخفيض على خدمات الاستحمام والعناية بالفرو لفترة محدودة</p>
+    </div>
+    <div class="card">
+      <div style="overflow:hidden"><img src="https://images.pexels.com/photos/7726077/pexels-photo-7726077.jpeg" alt="عرض الألعاب"></div>
+      <h3> اشترِ 2 واحصل على 3</h3>
+      <p>استمتع باللعب مع حيوانك الأليف مع خصم خاص</p>
+    </div>
+    <div class="card">
+      <div style="overflow:hidden"><img src="https://media.istockphoto.com/id/1171733307/photo/vet-with-dog-and-cat-puppy-and-kitten-at-doctor.jpg?s=1024x1024&w=is&k=20&c=UvUdFx8yXBrdyNMoP4ycnItKaHgX6o1gYngYrA0qakc=" alt="خصم 15%"></div>
+      <h3>خصم 15% على العناية الكاملة</h3>
+      <p>للحيوانات الجديدة في المركز، احصل على خصم خاص</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Dog comfort hotel — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
